@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>products</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md shadow-md">
+        <div class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex flex-col md:flex-row md:justify-between md:items-center">
+                <!-- Logo -->
+                <h1
+                    class="text-3xl md:text-4xl font-extrabold bg-gradient-to-r from-green-500 to-emerald-700 bg-clip-text text-transparent text-center md:text-left">
+                    🌿 Plantora
+                </h1>
+                <!-- Menu -->
+                <ul class="flex justify-center flex-wrap gap-4 md:gap-8 mt-4 md:mt-0 font-medium">
+
+                    <li>
+                        <a href="index.html" class="hover:text-green-600 hover:scale-110 transition duration-300">
+                            Home
+                        </a>
+                    </li>
+                    <li>
+                        <a href="products.html" class="hover:text-green-600 hover:scale-110 transition duration-300">
+                            Products
+                        </a>
+                    </li>
+                    <li>
+                        <a href="contact.html" class="hover:text-green-600 hover:scale-110 transition duration-300">
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+                <!-- Button -->
+                <div class="flex justify-center md:block mt-4 md:mt-0">
+                    <button
+                        class="bg-green-700 text-white px-5 py-2 rounded-full hover:bg-green-800 hover:scale-105 transition duration-300">
+                        Shop Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Sect
+    <!--hero section-->
+    <section class="bg-green-100 py-20 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold text-green-800">
+            Our Plant Collection
+        </h1>
+
+        <p class="mt-4 text-gray-600 text-lg">
+            Discover beautiful plants that bring life to every space.
+        </p>
+    </section>
+    <!--search bar-->
+    <!-- Modern Search Bar -->
+    <section class="py-10">
+        <div class="max-w-4xl mx-auto px-6">
+
+            <div class="relative">
+
+                <input type="text" placeholder="🔍 Search for plants..." class="w-full py-4 pl-6 pr-32 rounded-2xl border border-gray-200
+                       shadow-lg focus:outline-none focus:ring-4
+                       focus:ring-green-200 focus:border-green-500
+                       transition duration-300 text-lg">
+
+                <button class="absolute right-2 top-2 bg-green-600 text-white
+                       px-6 py-2 rounded-xl hover:bg-green-700
+                       hover:scale-105 transition duration-300">
+                    Search
+                </button>
+            </div>
+        </div>
+    </section>
+    <!--catogories section-->
+    <section class="pb-10 text-center">
+        <button class="bg-green-600  px-6 py-3 rounded-full m-2 hover:scale-105 transition">
+            Indoor Plants
+        </button>
+        <button class="bg-green-600 shadow px-6 py-3 rounded-full m-2 hover:scale-105 transition">
+            Outdoor Plants
+        </button>
+        <button class="bg-green-600 px-6 py-3 rounded-full m-2 hover:scale-105 transition">
+            Succulents
+        </button>
+        <button class="bg-green-600 px-6 py-3 rounded-full m-2 hover:scale-105 transition">
+            Flowering
+        </button>
+    </section>
+    <!--product section-->
+    <section class="pb-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div
+                    class="bg-white rounded-3xl shadow-xl overflow-hidden hover:-translate-y-4 transition duration-500">
+                    <img src="snek.webp" class="h-80 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold">Snake Plant</h3>
+                        <p class="text-green-600 font-bold">₹499</p>
+                        <button
+                            class="mt-4 w-full bg-green-600 text-white py-3 rounded-xl hover:bg-green-700 hover:scale-105 transition">
+                            Add To Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="bg-white rounded-3xl shadow-xl overflow-hidden hover:-translate-y-4 transition duration-500">
+                    <img src="money.jpg" class="h-80 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold">Money Plant</h3>
+                        <p class="text-green-600 font-bold">₹399</p>
+                        <button
+                            class="mt-4 w-full bg-green-600 text-white py-3 rounded-xl hover:bg-green-700 hover:scale-105 transition">
+                            Add To Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div
+                    class="bg-white rounded-3xl shadow-xl overflow-hidden hover:-translate-y-4 transition duration-500">
+                    <img src="Aloe-Vera.png.webp" class="h-80 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold">Aloe Vera</h3>
+                        <p class="text-green-600 font-bold">₹299</p>
+                        <button
+                            class="mt-4 w-full bg-green-600 text-white py-3 rounded-xl hover:bg-green-700 hover:scale-105 transition">
+                            Add To Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div
+                    class="bg-white rounded-3xl shadow-xl overflow-hidden hover:-translate-y-4 transition duration-500">
+                    <img src="mones.jpg" class="h-80 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold">Monstera</h3>
+                        <p class="text-green-600 font-bold">₹699</p>
+                        <button
+                            class="mt-4 w-full bg-green-600 text-white py-3 rounded-xl hover:bg-green-700 hover:scale-105 transition">
+                            Add To Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div
+                    class="bg-white rounded-3xl shadow-xl overflow-hidden hover:-translate-y-4 transition duration-500">
+                    <img src="spider.webp" class="h-80 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold">Spider Plant</h3>
+                        <p class="text-green-600 font-bold">₹499</p>
+                        <button
+                            class="mt-4 w-full bg-green-600 text-white py-3 rounded-xl hover:bg-green-700 hover:scale-105 transition">
+                            Add To Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div
+                    class="bg-white rounded-3xl shadow-xl overflow-hidden hover:-translate-y-4 transition duration-500">
+                    <img src="pease.webp" class="h-80 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold">Peace Lily</h3>
+                        <p class="text-green-600 font-bold">₹599</p><button
+                            class="mt-4 w-full bg-green-600 text-white py-3 rounded-xl hover:bg-green-700 hover:scale-105 transition">
+                            Add To Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Card 7 -->
+                <div
+                    class="bg-white rounded-3xl shadow-xl overflow-hidden hover:-translate-y-4 transition duration-500">
+                    <img src="jade.webp" class="h-80 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold">Jade Plant</h3>
+                        <p class="text-green-600 font-bold">₹799</p><button
+                            class="mt-4 w-full bg-green-600 text-white py-3 rounded-xl hover:bg-green-700 hover:scale-105 transition">
+                            Add To Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Card 8 -->
+                <div
+                    class="bg-white rounded-3xl shadow-xl overflow-hidden hover:-translate-y-4 transition duration-500">
+                    <img src="rubber.webp" class="h-80 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold">Rubber Plant</h3>
+                        <p class="text-green-600 font-bold">₹899</p><button
+                            class="mt-4 w-full bg-green-600 text-white py-3 rounded-xl hover:bg-green-700 hover:scale-105 transition">
+                            Add To Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Card 9 -->
+                <div
+                    class="bg-white rounded-3xl shadow-xl overflow-hidden hover:-translate-y-4 transition duration-500">
+                    <img src="areac.jpg" class="h-80 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold">Areca Palm</h3>
+                        <p class="text-green-600 font-bold">₹999</p><button
+                            class="mt-4 w-full bg-green-600 text-white py-3 rounded-xl hover:bg-green-700 hover:scale-105 transition">
+                            Add To Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg-green-50 py-16">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+
+            <div class="text-center">
+                <h3 class="text-2xl font-bold">🚚 Fast Delivery</h3>
+                <p>Quick delivery to your doorstep.</p>
+            </div>
+            <div class="text-center">
+                <h3 class="text-2xl font-bold">🌿 Fresh Plants</h3>
+                <p>Healthy and premium quality plants.</p>
+            </div>
+            <div class="text-center">
+                <h3 class="text-2xl font-bold">💚 Plant Care</h3>
+                <p>Expert guidance for every purchase.</p>
+            </div>
+    </section>
+    </div>
+    </section>
+    <!--footer sectiom-->
+    <!-- Footer -->
+    <footer class="bg-green-950 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-10">
+            <!-- Brand -->
+            <div>
+                <h2 class="text-3xl font-bold text-green-400">
+                    🌿 Plantora
+                </h2>
+                <p class="mt-4 text-gray-300">
+                    Bringing nature closer to your home with beautiful,
+                    healthy, and sustainable plants.
+                </p>
+            </div>
+            <!-- Quick Links -->
+            <div>
+                <h3 class="text-xl font-semibold mb-4">
+                    Quick Links
+                </h3>
+                <ul class="space-y-2 text-gray-300">
+                    <li><a href="#" class="hover:text-green-400">Home</a></li>
+                    <li><a href="#" class="hover:text-green-400">Products</a></li>
+                    <li><a href="#" class="hover:text-green-400">About Us</a></li>
+                    <li><a href="#" class="hover:text-green-400">Contact</a></li>
+                </ul>
+            </div>
+            <!-- Services -->
+            <div>
+                <h3 class="text-xl font-semibold mb-4">
+                    Services
+                </h3>
+                <ul class="space-y-2 text-gray-300">
+                    <li>Indoor Plants</li>
+                    <li>Outdoor Plants</li>
+                    <li>Plant Care Tips</li>
+                    <li>Home Decoration</li>
+                </ul>
+            </div>
+            <!-- Contact -->
+            <div>
+                <h3 class="text-xl font-semibold mb-4">
+                    Contact Us
+                </h3>
+                <p class="text-gray-300">
+                    📍 Kerala, India
+                </p>
+                <p class="text-gray-300 mt-2">
+                    📧 info@plantora.com
+                </p>
+                <p class="text-gray-300 mt-2">
+                    📞 +91 98765 43210
+                </p>
+                <!-- Social Icons -->
+                <div class="flex gap-4 mt-5 text-2xl">
+                    <a href="#" class="hover:text-green-400">🌐</a>
+                    <a href="#" class="hover:text-green-400">📘</a>
+                    <a href="#" class="hover:text-green-400">📷</a>
+                    <a href="#" class="hover:text-green-400">▶️</a>
+                </div>
+            </div>
+        </div>
+        <!-- Bottom Footer -->
+        <div class="border-t border-green-800 mt-10 pt-6 text-center text-gray-400">
+            <p>
+                © 2026 Plantora. All Rights Reserved. | Designed with 💚 by Priya
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>
